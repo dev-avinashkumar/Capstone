@@ -1,0 +1,6 @@
+@Fresher_Onboarding___Performance_Tracking_System_HostAddress = http://localhost:5190
+
+GET {{Fresher_Onboarding___Performance_Tracking_System_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
